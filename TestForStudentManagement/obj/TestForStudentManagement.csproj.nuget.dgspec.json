@@ -1,0 +1,158 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\All\\Материал\\Projects\\C#\\Learning_ngk\\MDK_02.02_SWDevInstrumentalMeans\\StudentManagement\\TestForStudentManagement\\TestForStudentManagement.csproj": {}
+  },
+  "projects": {
+    "D:\\All\\Материал\\Projects\\C#\\Learning_ngk\\MDK_02.02_SWDevInstrumentalMeans\\StudentManagement\\StudentManagement\\StudentManagement.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\All\\Материал\\Projects\\C#\\Learning_ngk\\MDK_02.02_SWDevInstrumentalMeans\\StudentManagement\\StudentManagement\\StudentManagement.csproj",
+        "projectName": "StudentManagement",
+        "projectPath": "D:\\All\\Материал\\Projects\\C#\\Learning_ngk\\MDK_02.02_SWDevInstrumentalMeans\\StudentManagement\\StudentManagement\\StudentManagement.csproj",
+        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
+        "outputPath": "D:\\All\\Материал\\Projects\\C#\\Learning_ngk\\MDK_02.02_SWDevInstrumentalMeans\\StudentManagement\\StudentManagement\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "CsvHelper": {
+              "target": "Package",
+              "version": "[33.1.0, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.5-beta1, )"
+            },
+            "YamlDotNet": {
+              "target": "Package",
+              "version": "[16.3.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\All\\Материал\\Projects\\C#\\Learning_ngk\\MDK_02.02_SWDevInstrumentalMeans\\StudentManagement\\TestForStudentManagement\\TestForStudentManagement.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\All\\Материал\\Projects\\C#\\Learning_ngk\\MDK_02.02_SWDevInstrumentalMeans\\StudentManagement\\TestForStudentManagement\\TestForStudentManagement.csproj",
+        "projectName": "TestForStudentManagement",
+        "projectPath": "D:\\All\\Материал\\Projects\\C#\\Learning_ngk\\MDK_02.02_SWDevInstrumentalMeans\\StudentManagement\\TestForStudentManagement\\TestForStudentManagement.csproj",
+        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
+        "outputPath": "D:\\All\\Материал\\Projects\\C#\\Learning_ngk\\MDK_02.02_SWDevInstrumentalMeans\\StudentManagement\\TestForStudentManagement\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\All\\Материал\\Projects\\C#\\Learning_ngk\\MDK_02.02_SWDevInstrumentalMeans\\StudentManagement\\StudentManagement\\StudentManagement.csproj": {
+                "projectPath": "D:\\All\\Материал\\Projects\\C#\\Learning_ngk\\MDK_02.02_SWDevInstrumentalMeans\\StudentManagement\\StudentManagement\\StudentManagement.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MSTest": {
+              "target": "Package",
+              "version": "[3.6.4, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.12.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
